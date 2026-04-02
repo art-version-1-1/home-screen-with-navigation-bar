@@ -85,10 +85,36 @@ li {
 
 .left-div {
     margin-left: 75px;
+    margin-right: 33%;
     margin-top: 50px;
+    padding-left: 25px;
+    padding-right: 500px;
+    padding-top: 30px;
+    padding-bottom: 30px;
 }
 
-/* .right-div {
+.right-div img{
     float: right;
-    object-fit: cover;
-} */
+    width: 23%;
+    height: auto;
+    margin-right: 4%;
+    margin-left: 10%;
+    border-radius: 3%;
+    margin-top: 45px;
+    /* mix-blend-mode: normal; */
+    
+}
+
+.login-btn {
+    text-decoration: none;
+    color: rgb(7, 0, 0);
+    font-size: 18px;
+    border: none;
+    background-color: transparent;
+    padding: 40px 40px;
+}
+
+.login-btn:hover {
+    color: rgb(252, 0, 0);
+    text-shadow: 12px 0 8px rgba(255, 255, 255, 0.5);
+}
